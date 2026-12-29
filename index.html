@@ -10,24 +10,32 @@ nav{display:flex;justify-content:center;gap:24px;padding-top:22px;font:bold 16px
 #itozha h1{color:#19394a}#itozha button{background:#19394a}#itozha .disc:after{filter:hue-rotate(180deg)}
 .credit{font:15px Georgia;margin-top:12px}article{border:0}h2{font-size:25px}button{flex:none}
 @media(max-width:760px){main{margin:auto;padding:28px 0}nav{font-size:14px;gap:14px}header{letter-spacing:1px}}
+#story{display:grid;grid-template-columns: minmax(190px,29%) 1fr;gap:clamp(24px,4vw,48px);max-width:950px;padding:48px 0 36px;align-items:start}
+#story figure{margin:4px 0 0;padding:9px 9px 17px;background:#fffaf0;box-shadow:0 6px 17px #44270820,0 0 0 1px #684a2c26;transform:rotate(-1.5deg)}
+#story img{width:100%;height:auto;box-shadow:none;border-radius:0}
+#story h2{color:#19394a;font-size:clamp(26px,3vw,34px);line-height:1.13;margin:9px 0 18px;text-wrap:balance}
+#story small{letter-spacing:2px}
+#story p:last-child{font-style:italic;color:#185853}
+.credit a{text-underline-offset:3px;text-decoration-color:#18585366}
+@media(max-width:720px){#story{display:block;max-width:460px;padding:32px 0}#story figure{width:64%;max-width:235px;margin:0 auto 28px}#story h2,#story small{display:block;text-align:center}}
 </style>
 <header><a href="https://www.youtube.com/@Denis_Stein">ДЕНИС ШТЕЙН</a><a href="#story">ОБ АВТОРЕ ↓</a></header>
 <nav><a href="#stimul">Русский стимул · 18+</a><a href="#itozha">Итожа жизнь</a></nav><main id="stimul"><div class="art"><div class="disc"></div><img src="cover.jpg" alt="Обложка «Русского стимула» с усатым мужичком и клаксоном"></div>
 <section><small>БЕЗ ЦЕНЗУРЫ · 18+</small><h1>Русский стимул</h1>Песня для хозяйственно-бытового применения
-<div class="credit">Стихи Чеслава Гриневича</div><audio class="song" preload="metadata" src="stimul.mp3" controls></audio>
+<div class="credit"><a href="#story">Стихи Чеслава Гриневича</a></div><audio class="song" preload="metadata" src="stimul.mp3" controls></audio>
 <div class="row panel" style="display:none"><button aria-label="Слушать">▶</button><div class="track"><input aria-label="Перемотка" type="range" min="0" max="226" step=".1" value="0"><div class="time"><span class="now">0:00</span><span class="end">3:46</span></div></div></div>
 <a class="save" download="Русский стимул (18+).mp3" href="stimul.mp3">↓ Скачать MP3 · 5,4 МБ</a><div class="msg"></div></section></main>
 <main id="itozha"><div class="art"><div class="disc"></div><img src="itozha.jpg" alt="Пустая скамейка и трость под старым деревом на закате"></div>
 <section><small>РЕКВИЕМ ПО XX ВЕКУ</small><h1>Итожа жизнь</h1>«Хотя жить я ещё не устал…»
-<div class="credit">Стихи Чеслава Гриневича</div><audio class="song" preload="metadata" src="itozha.mp3" controls></audio>
+<div class="credit"><a href="#story">Стихи Чеслава Гриневича</a></div><audio class="song" preload="metadata" src="itozha.mp3" controls></audio>
 <div class="row panel" style="display:none"><button aria-label="Слушать">▶</button><div class="track"><input aria-label="Перемотка" type="range" min="0" max="320" step=".1" value="0"><div class="time"><span class="now">0:00</span><span class="end">5:20</span></div></div></div>
 <a class="save" download="Итожа жизнь.mp3" href="itozha.mp3">↓ Скачать MP3 · 7,1 МБ</a><div class="msg"></div></section></main>
 
-<article id="story"><h2>Чеслав Антонович Гриневич</h2>
-<p>Лет восемь назад Чеслав Антонович открыл свою тетрадь и надиктовал мне два стихотворения. Он много писал, но после его смерти рукописи были утрачены. Сохранились только два стихотворения. Оба у меня.</p>
+<article id="story"><figure><a href="grinevich.webp" aria-label="Открыть фотографию в полном размере"><img src="grinevich.webp" width="660" height="767" alt="Чеслав Антонович Гриневич"></a></figure><div><small>АВТОР СТИХОВ</small><h2>Чеслав Антонович Гриневич</h2>
+<p>Чеслав Антонович жил в посёлке Взморье Калининградской области. Лет восемь назад он надиктовал мне из своей тетради два стихотворения. Он много писал, но после его смерти рукописи были утрачены. Сохранились только два стихотворения. Оба у меня.</p>
 <p>«Итожа жизнь» Чеслав Антонович очень просил где-нибудь опубликовать. Я выполнил обещание и назвал свой видеоролик «Реквием по XX веку». Здесь я вернул стихотворению название, которое дал ему автор.</p>
 <p>Удивительно, как эти две песни дополняют друг друга. Если на душе тоскливо, включите «Русский стимул». Если же вас вдруг одолела беспричинная радость, включите «Итожа жизнь». Ваш эмоциональный фон быстро нормализуется. :)</p>
-<p>Денис Штейн</p></article><footer>Музыка и вокал · Suno<a href="https://www.youtube.com/@Denis_Stein">Мой канал ↗</a></footer>
+<p>Денис Штейн</p></div></article><footer>Музыка и вокал · Suno<a href="https://www.youtube.com/@Denis_Stein">Мой канал ↗</a></footer>
 <script>
 for(const root of document.querySelectorAll('main')){
 
