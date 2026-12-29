@@ -18,7 +18,17 @@ nav{display:flex;justify-content:center;gap:24px;padding-top:22px;font:bold 16px
 #story p:last-child{font-style:italic;color:#185853}
 .credit a{text-underline-offset:3px;text-decoration-color:#18585366}
 @media(max-width:720px){#story{display:block;max-width:460px;padding:32px 0}#story figure{width:64%;max-width:235px;margin:0 auto 28px}#story h2,#story small{display:block;text-align:center}}
-#story .years{margin:-8px 0 18px;font-style:italic;letter-spacing:1px;color:#185853}@media(max-width:720px){#story .years{text-align:center}}</style>
+#story .years{margin:-8px 0 18px;font-style:italic;letter-spacing:1px;color:#185853}@media(max-width:720px){#story .years{text-align:center}}
+#contacts{border-top:1px solid #82755d;padding:26px 0 32px}
+#contacts h2{color:#19394a;margin:0 0 19px;font-size:26px}
+.contact-list{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.contact-list a{display:block;text-decoration:none;padding:9px 0}
+.contact-list span{display:block;font: bold 13px Arial;color:#493e32;margin-bottom:5px}
+.contact-list em{font:normal 17px Georgia;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#18585360}
+.contact-list a:hover em,.contact-list a:focus-visible em{color:#a72916;text-decoration-color:currentColor}
+@media(max-width:850px){.contact-list{grid-template-columns:1fr 1fr;gap:12px}#contacts{max-width:460px;margin:auto}}
+@media(max-width:380px){.contact-list{grid-template-columns:1fr;gap:3px}}
+</style>
 <header><a href="https://www.youtube.com/@Denis_Stein">ДЕНИС ШТЕЙН</a><a href="#story">ОБ АВТОРЕ ↓</a></header>
 <nav><a href="#stimul">Русский стимул · 18+</a><a href="#itozha">Итожа жизнь</a></nav><main id="stimul"><div class="art"><div class="disc"></div><img src="cover.jpg" alt="Обложка «Русского стимула» с усатым мужичком и клаксоном"></div>
 <section><small>БЕЗ ЦЕНЗУРЫ · 18+</small><h1>Русский стимул</h1>Песня для хозяйственно-бытового применения
@@ -37,7 +47,15 @@ nav{display:flex;justify-content:center;gap:24px;padding-top:22px;font:bold 16px
 <p>Примерно в 2018 году Чеслав Антонович надиктовал мне из своей тетради два стихотворения. Он много писал, но после его смерти рукописи были утрачены. Сохранились только два стихотворения. Оба у меня.</p>
 <p>«Итожа жизнь» Чеслав Антонович очень просил где-нибудь опубликовать. Я выполнил обещание и назвал свой видеоролик «Реквием по XX веку». Здесь я вернул стихотворению название, которое дал ему автор.</p>
 <p>Удивительно, как эти две песни дополняют друг друга. Если на душе тоскливо, включите «Русский стимул». Если же вас вдруг одолела беспричинная радость, включите «Итожа жизнь». Ваш эмоциональный фон быстро нормализуется. :)</p>
-<p>Денис Штейн</p></div></article><footer>Музыка и вокал · Suno<a href="https://www.youtube.com/@Denis_Stein">Мой канал ↗</a></footer>
+<p>Денис Штейн</p></div></article><section id="contacts" aria-labelledby="contact-title">
+<h2 id="contact-title">Денис Штейн · Контакты</h2>
+<div class="contact-list">
+<a href="https://t.me/s/stein_denis"><span>Telegram-канал</span><em>@stein_denis</em></a>
+<a href="https://t.me/SteinDen"><span>Написать в Telegram</span><em>@SteinDen</em></a>
+<a href="mailto:steinden@mail.ru"><span>Электронная почта</span><em>steinden@mail.ru</em></a>
+<a href="https://vk.com/steinden"><span>Профиль ВКонтакте</span><em>vk.com/steinden</em></a>
+</div></section>
+<footer>Музыка и вокал · Suno<a href="https://www.youtube.com/@Denis_Stein">Мой YouTube ↗</a></footer>
 <script>
 for(const root of document.querySelectorAll('main')){
 
